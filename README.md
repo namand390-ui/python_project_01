@@ -40,6 +40,3 @@ ATM_Banking_System/
 
 ## Author
 Naman Deep
-
-## License
-This project is created for educational purposes.
